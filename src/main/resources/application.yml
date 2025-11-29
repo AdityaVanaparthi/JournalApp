@@ -1,16 +1,1 @@
-spring:
-  data:
-    mongodb:
-      uri: mongodb+srv://vanaparthiaditya3:Adityavanaparthi12@cluster0.pjudz9r.mongodb.net/?retryWrites=true&w=majority&appName=Cluster0
-      database: journaldb
-      auto-index-creation: true
 
-server:
-  port: 8081
-  servlet:
-    context-path: /journal
-
-
-weather:
-  api:
-    key: 83a229a3f26c767f610f2937d729be41
